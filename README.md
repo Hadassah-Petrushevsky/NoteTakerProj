@@ -1,2 +1,34 @@
 # NoteTakerProj
-AI Meeting Notes Generator
+# AI Meeting Notes Generator
+
+Turns messy meeting transcripts or rough notes into clean, factual summaries using a local AI model.
+
+## How to Run It
+
+1. Make sure **Ollama** is installed and running locally with `llama3:latest` downloaded:
+   ```bash
+   ollama pull llama3:latest
+   ```
+
+2. Clone the repository and go into the project folder:
+   ```bash
+   git clone <your-github-repo-url>
+   cd NoteTakerProj/Module/projectfirst
+   ```
+
+3. Install the required libraries:
+   ```bash
+   pip install gradio openai python-dotenv
+   ```
+
+4. Create a `.env` file inside `Module/projectfirst/` with these lines:
+   ```env
+   MODEL_PROVIDER=openai
+   OPENAI_API_KEY=ollama
+   OPENAI_MODEL=llama3:latest
+   ```
+
+5. Run the app and open the local link shown in the terminal (`http://127.0.0.1:7860`):
+   ```bash
+   python main.py
+   ```
