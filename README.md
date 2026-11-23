@@ -1,5 +1,4 @@
-# NoteTakerProj
-# AI Meeting Notes Generator
+# AI Meeting Notes Generator Instructions
 
 Turns messy meeting transcripts or rough notes into clean, factual summaries using a local AI model.
 
