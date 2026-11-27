@@ -31,3 +31,6 @@ Turns messy meeting transcripts or rough notes into clean, factual summaries usi
    ```bash
    python main.py
    ```
+
+## Acknowledgments
+- Base project architecture adapted from the [Build an AI Meeting Notes Summarizer with Python & OpenAI](https://youtube.com) tutorial, modified to run locally with Ollama (`llama3:latest`) and customized for meeting note requirements.
