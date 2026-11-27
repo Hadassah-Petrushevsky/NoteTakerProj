@@ -2,6 +2,11 @@
 
 Turns messy meeting transcripts or rough notes into clean, factual summaries using a local AI model.
 
+## Assumptions Made
+- Meeting content is already available as English plain text (a transcript or rough written notes) rather than audio files.
+- Meetings are standard length (~15–60 minutes) and fit within a single LLM prompt window.
+- Users have Ollama installed locally with `llama3:latest` pulled.
+
 ## How to Run It
 
 1. Make sure **Ollama** is installed and running locally with `llama3:latest` downloaded:
