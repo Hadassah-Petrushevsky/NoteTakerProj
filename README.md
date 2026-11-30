@@ -38,4 +38,4 @@ Turns messy meeting transcripts or rough notes into clean, factual summaries usi
    ```
 
 ## Acknowledgments
-- Base project architecture adapted from the [Build an AI Meeting Notes Summarizer with Python & OpenAI](https://youtube.com) tutorial, modified to run locally with Ollama (`llama3:latest`) and customized for meeting note requirements.
+- Base project architecture adapted from the [Build an AI Meeting Notes Summarizer with Python & OpenAI](https://www.youtube.com/watch?v=8I56qtRTyGs&t=2496s) tutorial, modified to run locally with Ollama (`llama3:latest`) and customized for meeting note requirements.
